@@ -1,134 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ОктоГеймс - разработка и геймдизайн</title>
-<style>
-  /* Общие стили */
-  body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background: #f5f5f5;
-    color: #333;
-    line-height: 1.6;
-  }
-  html { scroll-behavior: smooth; }
-  section { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
-
-  /* Шапка */
-  header {
-    background: linear-gradient(90deg, #1a2a4f, #2c3e50);
-    color: white;
-    padding: 30px 20px;
-    text-align: center;
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-  }
-  header img {
-    max-height: 80px;
-    margin-bottom: 10px;
-  }
-  header h1 {
-    margin: 10px 0 5px;
-    color: #ffffff; /* заголовок белый */
-  }
-  header p {
-    margin: 0;
-    font-size: 2rem;
-    color: #f1c40f; /* подзаголовок жёлтый */
-  }
-
-  /* Основной контент */
-  main { max-width: 950px; margin: 30px auto; padding: 0 20px; }
-  section { margin-bottom: 40px; background: white; padding: 25px 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-  section:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
-  h2 { color: #2980b9; margin-bottom: 20px; }
-
-  /* Списки и ссылки */
-  ul { padding-left: 20px; }
-  a { color: #2980b9; text-decoration: none; transition: color 0.2s; }
-  a:hover { color: #f1c40f; text-decoration: underline; }
-
-  /* Скриншоты */
-  .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
-  .screenshots img { width: 100%; height: auto; border-radius: 6px; transition: transform 0.3s, box-shadow 0.3s; }
-  .screenshots img:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
-
-  /* Контакты с картинками */
-  .contact-list li { display: flex; align-items: center; margin-bottom: 10px; font-size: 1rem; }
-  .contact-list img { width: 20px; height: 20px; margin-right: 8px; }
-
-  /* Адаптивность */
-  @media (max-width: 500px) {
-    header h1 { font-size: 1.5rem; }
-    header p { font-size: 0.9rem; }
-    section { padding: 20px 15px; }
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OctoGames — делаю игры</title>
+<meta name="description" content="Игры OctoGames. Проекты для браузера и Steam.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-  <img src="logo.png" alt="Логотип корона">
-  <h1>ОктоГеймс (OctoGames)</h1>
-  <p>разработка и геймдизайн</p>
+<header class="wrap top">
+<a class="brand" href="#home"><img src="logo.png" alt=""> OctoGames</a>
+<nav aria-label="Разделы сайта"><a href="#games">Игры</a><a href="#contacts">Контакты</a></nav>
 </header>
-
-<main>
-  <section id="about">
-    <h2>Обо мне</h2>
-    <p>Разрабатываю игр разной сложнойсти и разных платформ. В основном использую Construct 3 и Unity. Так же занимаюсь графикой и геймдизайном. Основной фокус — HTML5 игры для разных платформ, включая Poki и GamePush.</p>
-  </section>
-
-  <section id="projects">
-    <h2>Проекты</h2>
-    <p>В данный момент в разработке игра для Steam:</p>
-    <ul>
-      <li><a href="https://store.steampowered.com/app/1731190/Weiter/" target="_blank">Игра "Weiter" на Steam</a></li>
-    </ul>
-  </section>
-
-  <section id="screenshots">
-    <h2>Скриншоты игр</h2>
-    <div class="screenshots">
-      <img src="screen_01.png" alt="Скриншот игры 01">
-      <img src="screen_02.png" alt="Скриншот игры 02">
-      <img src="screen_1.png" alt="Скриншот игры 1">
-      <img src="screen_2.png" alt="Скриншот игры 2">
-      <img src="screen_3.png" alt="Скриншот игры 3">
-      <img src="screen_4.png" alt="Скриншот игры 4">
-      <img src="screen_5.png" alt="Скриншот игры 5">
-      <img src="screen_6.png" alt="Скриншот игры 6">
-      <img src="screen_7.png" alt="Скриншот игры 7">
-      <img src="screen_8.png" alt="Скриншот игры 8">
-    </div>
-  </section>
-
-  <section id="contacts">
-    <h2>Контакты</h2>
-    <p>По вопросам сотрудничества, обращайтесь по следующим контактам:
-    <ul class="contact-list">
-      <li><img src="mail-icon.png" alt="Почта"><a href="mailto:octogames.dev@gmail.com">octogames.dev@gmail.com</a></li>
-      <li><img src="telegram-icon.png" alt="Телеграм"><a href="https://t.me/tresheron" target="_blank">@tresheron</a></li>
-    </ul>
-  </section>
+<main id="home" class="wrap">
+<section class="hero" aria-labelledby="headline">
+<div>
+<h1 id="headline">Делаю игры<span>.</span></h1>
+<p>Браузерные головоломки, аркады и проекты для Steam.</p>
+<a class="button" href="#games">Смотреть игры <span aria-hidden="true">↓</span></a>
+</div>
+<figure><img src="screen_01.png" alt="Карта игрового мира с островами и уровнями"><figcaption>Карта уровней одного из проектов OctoGames</figcaption></figure>
+</section>
+<section id="games" aria-labelledby="games-title">
+<h2 id="games-title">Игры</h2>
+<article class="feature"><div><p class="platform">Steam</p><h3>Weiter</h3><a href="https://store.steampowered.com/app/1731190/Weiter/">Открыть в Steam <span aria-hidden="true">↗</span></a></div></article>
+<h3 class="section-title">Браузерные проекты</h3>
+<div class="games">
+<figure class="game"><img src="screen_1.png" alt="Изометрическая ферма с грядками и ветряком" loading="lazy"><figcaption>Мини-ферма</figcaption></figure>
+<figure class="game"><img src="screen_2.png" alt="Головоломка с цветными элементами в колбах" loading="lazy"><figcaption>Сортировка</figcaption></figure>
+<figure class="game"><img src="screen_3.png" alt="Головоломка с цветными геометрическими деталями" loading="lazy"><figcaption>Фигуры</figcaption></figure>
+<figure class="game"><img src="screen_4.png" alt="Поле с линиями и игровыми объектами" loading="lazy"><figcaption>Соединение линий</figcaption></figure>
+<figure class="game"><img src="screen_5.png" alt="Игровые предметы и островки на воде" loading="lazy"><figcaption>Острова</figcaption></figure>
+<figure class="game"><img src="screen_6.png" alt="Прозрачная ёмкость с разноцветными шариками" loading="lazy"><figcaption>Игра с шариками</figcaption></figure>
+<figure class="game"><img src="screen_7.png" alt="Персонаж под рядом золотых предметов" loading="lazy"><figcaption>Аркада</figcaption></figure>
+<figure class="game"><img src="screen_02.png" alt="Яркие препятствия на зелёном игровом поле" loading="lazy"><figcaption>Аркадный уровень</figcaption></figure>
+<figure class="game"><img src="screen_8.png" alt="Игровая сцена с персонажем и панелью строительства" loading="lazy"><figcaption>Игровая сцена</figcaption></figure></div></section>
 </main>
-
-<script>
-  // Плавное появление блоков при скролле
-  const sections = document.querySelectorAll('section');
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if(entry.isIntersecting){
-        entry.target.style.opacity = 1;
-        entry.target.style.transform = 'translateY(0)';
-      }
-    });
-  }, {threshold: 0.2});
-  sections.forEach(section => observer.observe(section));
-</script>
-
-</body>
-</html>
+<footer id="contacts" class="wrap footer"><div><h2>Сотрудничество</h2><p>Свяжись со мной, чтобы обсудить игру или совместный проект.</p></div><div><a href="mailto:octogames.dev@gmail.com">octogames.dev@gmail.com</a><a href="https://t.me/tresheron">Telegram · @tresheron</a></div></footer>
+</body></html>
